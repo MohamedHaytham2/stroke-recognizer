@@ -61,7 +61,7 @@ Every miss in the steady condition is a straight line read as a check or a zigza
 - The score is relative. 0.87 means "closer than the others", not "87% sure".
 - Rotation invariance is what costs the straight line its accuracy: rotating a line to its indicative angle makes its direction meaningless.
 - It is a single-user demo with no storage. Nothing is saved between page loads.
-- The Arabic font is Changa, embedded in `fonts/`. The Arabic copy is Egyptian Arabic.
+- The Arabic font is Changa, embedded in the repo as `Changa.ttf`. The Arabic copy is Egyptian Arabic.
 
 ## If someone asks about it in an interview
 
@@ -84,6 +84,10 @@ templates.py       the twelve gestures as point lists
 bench.py           the two-condition benchmark, writes results.json
 results.json       the measured output the page displays
 test_recognize.py  unit tests for the recognizer
-static/            the page: index.html, style.css, app.js
-fonts/Changa.ttf   the embedded Arabic and Latin typeface
+index.html         the page
+style.css          its styling
+app.js             drawing pad, language switch, rendering
+Changa.ttf         the embedded Arabic and Latin typeface
+demo.mp4           screen recording of the app running
+card-en.jpg        the card image
 ```
