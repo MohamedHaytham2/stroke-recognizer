@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stroke — draw a shape, it names it</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span>Stroke</div>
+  <p class="tag" data-en="Draw one line with a finger or a mouse. Twelve templates, the $1 recognizer, and the top three answers with their scores." data-ar="ارسم خط واحد بإيدك أو بالماوس. اتناشر شكل، وخوارزمية $1، وتلات إجابات بدرجاتهم.">Draw one line with a finger or a mouse.</p>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" class="on">EN</button>
+    <button type="button" data-lang="ar">ع</button>
+  </div>
+</header>
+
+<main>
+  <section class="pad-wrap">
+    <div class="pad" id="pad">
+      <canvas id="ink" width="560" height="440"></canvas>
+      <p class="hint" id="hint" data-en="Draw here" data-ar="ارسم هنا">Draw here</p>
+    </div>
+    <div class="pad-foot">
+      <button type="button" class="ghost" id="clear" data-en="Clear" data-ar="امسح">Clear</button>
+      <span class="meta" id="meta"></span>
+    </div>
+  </section>
+
+  <aside class="results">
+    <h2 data-en="What it thinks" data-ar="بيقول إيه">What it thinks</h2>
+    <div id="list"><p class="empty" data-en="Nothing drawn yet. The recognizer runs the moment you lift your finger." data-ar="لسه مرسمتش. الخوارزمية بتشتغل أول ما ترفع إيدك.">Nothing drawn yet.</p></div>
+    <h2 class="gap" data-en="The twelve templates" data-ar="الاتناشر شكل">The twelve templates</h2>
+    <div class="gallery" id="gallery"></div>
+  </aside>
+
+  <section class="bench">
+    <h2 data-en="The same 480 strokes, twice" data-ar="نفس الـ 480 خط، مرتين">The same 480 strokes, twice</h2>
+    <div class="cards">
+      <article class="bcard"><h3 data-en="Steady hand" data-ar="إيد ثابتة">Steady hand</h3><dl id="b1"></dl></article>
+      <article class="bcard"><h3 data-en="Wild stroke" data-ar="خط متلخبط">Wild stroke</h3><dl id="b2"></dl></article>
+    </div>
+    <p class="foot" data-en="Twelve gestures, forty variants each: rotated, scaled, jittered and thinned. The recognizer is rotation invariant, which is why it holds up on a steady hand and why the shapes that differ only by angle, like v, caret and triangle, collapse into each other on a wild one." data-ar="اتناشر شكل، أربعين نسخة لكل واحد: متدوّر ومتكبّر ومهزوز ومخفّف. الخوارزمية مش بتفرق بالزاوية، وعشان كده بتصمد مع الإيد الثابتة، وعشان كده كمان الأشكال اللي بتفرق بالزاوية بس زي v وcaret والمثلث بتتلخبط مع بعض في الخط المتلخبط.">Twelve gestures, forty variants each.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

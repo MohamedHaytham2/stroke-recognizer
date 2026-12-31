@@ -1,0 +1,2 @@
+# Stroke runs on the Python standard library alone.
+# Nothing to install; this file exists so the setup step is explicit.

@@ -1,0 +1,212 @@
+{
+  "gestures": 12,
+  "variants_per_gesture": 40,
+  "conditions": {
+    "steady hand": {
+      "trials": 480,
+      "correct": 470,
+      "accuracy": 0.9792,
+      "mean_ms": 0.239,
+      "p95_ms": 0.25,
+      "per_gesture": {
+        "circle": {
+          "correct": 40,
+          "total": 40
+        },
+        "line": {
+          "correct": 30,
+          "total": 40
+        },
+        "caret": {
+          "correct": 40,
+          "total": 40
+        },
+        "zigzag": {
+          "correct": 40,
+          "total": 40
+        },
+        "arrow right": {
+          "correct": 40,
+          "total": 40
+        },
+        "arrow left": {
+          "correct": 40,
+          "total": 40
+        },
+        "check": {
+          "correct": 40,
+          "total": 40
+        },
+        "cross": {
+          "correct": 40,
+          "total": 40
+        },
+        "rectangle": {
+          "correct": 40,
+          "total": 40
+        },
+        "triangle": {
+          "correct": 40,
+          "total": 40
+        },
+        "v": {
+          "correct": 40,
+          "total": 40
+        },
+        "s curve": {
+          "correct": 40,
+          "total": 40
+        }
+      },
+      "misses": [
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "zigzag"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        }
+      ]
+    },
+    "wild stroke": {
+      "trials": 480,
+      "correct": 278,
+      "accuracy": 0.5792,
+      "mean_ms": 0.221,
+      "p95_ms": 0.25,
+      "per_gesture": {
+        "circle": {
+          "correct": 40,
+          "total": 40
+        },
+        "line": {
+          "correct": 24,
+          "total": 40
+        },
+        "caret": {
+          "correct": 19,
+          "total": 40
+        },
+        "zigzag": {
+          "correct": 20,
+          "total": 40
+        },
+        "arrow right": {
+          "correct": 23,
+          "total": 40
+        },
+        "arrow left": {
+          "correct": 22,
+          "total": 40
+        },
+        "check": {
+          "correct": 22,
+          "total": 40
+        },
+        "cross": {
+          "correct": 22,
+          "total": 40
+        },
+        "rectangle": {
+          "correct": 20,
+          "total": 40
+        },
+        "triangle": {
+          "correct": 20,
+          "total": 40
+        },
+        "v": {
+          "correct": 21,
+          "total": 40
+        },
+        "s curve": {
+          "correct": 25,
+          "total": 40
+        }
+      },
+      "misses": [
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "zigzag"
+        },
+        {
+          "gesture": "line",
+          "said": "zigzag"
+        },
+        {
+          "gesture": "line",
+          "said": "zigzag"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        },
+        {
+          "gesture": "line",
+          "said": "arrow right"
+        },
+        {
+          "gesture": "line",
+          "said": "check"
+        }
+      ]
+    }
+  }
+}
